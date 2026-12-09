@@ -33,4 +33,8 @@ Skriv en kort beskrivning av vad du ska bygga och vad applikationen ska kunna g�
 Jag skulle ha använt Vanilla JS
 - Vad behöver jag göra härnäst?
 
+  ### Datum 12-09-2026
+  - Vad har jag gjort: jag har gjort så att en prenumerant kan läggas till.
+  - Vad har jag lärt mig: 
+
 //gör en ny ###Dag [number] dagligen!
